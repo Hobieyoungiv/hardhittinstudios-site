@@ -165,6 +165,13 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red2);outline-offs
  .hero h1{font-size:clamp(64px,19vw,96px)}
  .hero p{font-size:17px}
 }
+
+/* 11-21 cards pass: one featured project, a pair, then the in-development teaser */
+.proj .pcard:first-child{grid-column:1/-1;padding:34px 34px 30px}
+.proj .pcard:first-child h3{font-size:clamp(44px,6vw,64px)}
+.proj .pcard:first-child p{font-size:17px;max-width:640px}
+.proj .pcard:last-child{grid-column:1/-1;background:none;border:1px dashed #4a1010;border-left:3px solid var(--red)}
+.proj .pcard:last-child h3{font-size:30px}
 </style>
 </head>
 <body>
@@ -192,10 +199,10 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red2);outline-offs
  <div class="head"><span class="num">02</span><h2>Work</h2></div>
  <p class="lead">A few real examples, straight from the projects.</p>
  <div class="gal">
-  <figure><img src="assets/work/agent_check.png" alt="AI agent checking recorded frames" loading="lazy"><figcaption><b>AI agent: record it, check every frame</b>Agents record each new attack in-game, then check every frame (feet, effects, how much of the screen it covers) before anyone looks at it.</figcaption></figure>
-  <figure><img src="assets/work/bugfix.png" alt="Bug fix case: teleport strike" loading="lazy"><figcaption><b>Code fix: the teleport that went backwards</b>Found from the logs, not guessed: one cause, one fix, then re-tested frame by frame.</figcaption></figure>
-  <figure><img src="assets/work/roblox.png" alt="Five published Roblox games" loading="lazy"><figcaption><b>5 Roblox games, live</b>Built, tested and published: dig, fish, climb, scrap and factory games.</figcaption></figure>
-  <figure><img src="assets/work/discord_kit.png" alt="Discord Bot Starter Kit" loading="lazy"><figcaption><b>Discord Bot Starter Kit</b>17 ready-to-run commands, tested on a live server, sold on Gumroad.</figcaption></figure>
+  <figure><img src="assets/work/agent_check.webp" width="1200" height="750" alt="AI agent checking recorded frames" loading="lazy"><figcaption><b>AI agent: record it, check every frame</b>Agents record each new attack in-game, then check every frame (feet, effects, how much of the screen it covers) before anyone looks at it.</figcaption></figure>
+  <figure><img src="assets/work/bugfix.webp" width="1200" height="750" alt="Bug fix case: teleport strike" loading="lazy"><figcaption><b>Code fix: the teleport that went backwards</b>Found from the logs, not guessed: one cause, one fix, then re-tested frame by frame.</figcaption></figure>
+  <figure><img src="assets/work/roblox.webp" width="1200" height="750" alt="Five published Roblox games" loading="lazy"><figcaption><b>5 Roblox games, live</b>Built, tested and published: dig, fish, climb, scrap and factory games.</figcaption></figure>
+  <figure><img src="assets/work/discord_kit.webp" width="1200" height="675" alt="Discord Bot Starter Kit" loading="lazy"><figcaption><b>Discord Bot Starter Kit</b>17 ready-to-run commands, tested on a live server, sold on Gumroad.</figcaption></figure>
  </div>
 </div></section>
 

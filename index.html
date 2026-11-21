@@ -82,7 +82,7 @@ details li b{color:#ddd}
 .bcard.wide{grid-column:1/-1}
 .bcard.wide ul{grid-template-columns:repeat(2,1fr);column-gap:24px}
 @media (max-width:760px){.bcard.wide ul{grid-template-columns:1fr}}
-.bcard .soon{position:absolute;top:16px;right:16px;font-size:11px;font-weight:700;letter-spacing:2px;color:var(--red2);border:1px solid var(--red);padding:3px 8px}
+.bcard .soon{position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;letter-spacing:2px;color:var(--red2);border:1px solid var(--red);padding:3px 8px}
 
 /* projects */
 .proj{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -106,7 +106,7 @@ details li b{color:#ddd}
 .card h3{font-size:34px}
 .card p{color:var(--dim);font-size:14px;margin-top:4px}
 .price{flex:none;text-align:right;font:400 38px "Bebas Neue",sans-serif;color:var(--red2);line-height:1}
-.price small{display:block;font:600 11px Inter,sans-serif;letter-spacing:2px;color:var(--dim)}
+.price small{display:block;font:600 12px Inter,sans-serif;letter-spacing:2px;color:var(--dim)}
 
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st}
 .step{background:var(--panel);padding:22px 18px;border-left:3px solid var(--red)}
@@ -151,12 +151,26 @@ nav .links a.on{color:var(--red2)}
 .tiles a span{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--dim);letter-spacing:0;margin-top:4px}
 .tiles a:hover{border-color:var(--red)}
 .nextp{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-@media (max-width:760px){nav .links{display:flex!important;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}nav .links a{margin-left:0;font-size:11px;letter-spacing:1px}.tiles{grid-template-columns:1fr 1fr}.phead{padding-top:170px}.phead h1{font-size:52px}}
+@media (max-width:760px){nav .links{display:flex!important;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}nav .links a{margin-left:0;font-size:13px;letter-spacing:1px}.tiles{grid-template-columns:1fr 1fr}.phead{padding-top:170px}.phead h1{font-size:52px}}
+
+/* 11-21 site-design pass (homepage): phone nav, one logo on phones, bigger phone headline, readable sizes, focus, reduced motion */
+a:focus-visible,summary:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.hero::before,.hero .mark{animation:none}html{scroll-behavior:auto}}
+@media (max-width:760px){
+ nav .wrap{flex-wrap:wrap;gap:10px;padding-top:14px;padding-bottom:10px}
+ .logo{font-size:24px}.logo img{width:40px;height:40px}
+ nav .links{width:100%;justify-content:space-between!important;gap:0!important;border-top:1px solid #2a0a0a;padding-top:10px}
+ nav .links a{font-size:13px;letter-spacing:1px}
+ .hero .mark{display:none}
+ .hero .wrap{padding-top:130px}
+ .hero h1{font-size:clamp(64px,19vw,96px)}
+ .hero p{font-size:17px}
+}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
- <a class="logo" href="index.html"><img src="assets/hhs_badge_256.png" alt="Hard Hittin Studios logo">HARD HITTIN<b>STUDIOS</b></a>
+ <a class="logo" href="index.html"><img src="assets/hhs_badge_256.png" alt="Hard Hittin Studios logo" width="52" height="52">HARD HITTIN<b>STUDIOS</b></a>
  <div class="links"><a href="index.html" class="on">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About + FAQ</a><a href="https://hobieyoung.gumroad.com" target="_blank" rel="noopener">Shop</a></div>
 </div></nav>
 
@@ -172,7 +186,7 @@ nav .links a.on{color:var(--red2)}
    <a class="btn out" href="work.html">See my work</a>
   </div>
   </div>
- <img class="mark" src="assets/hhs_badge_512.png" alt="Hard Hittin Studios logo">
+ <img class="mark" src="assets/hhs_badge_512.png" alt="" width="400" height="400">
 </div>
 </header>
 

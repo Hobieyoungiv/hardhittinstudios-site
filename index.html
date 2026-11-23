@@ -1,215 +1,57 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hard Hittin Studios - Hobie Young</title>
-<link rel="icon" type="image/png" href="assets/hhs_badge_64.png">
-<meta name="description" content="I build games, Discord bots, websites, AI agent tools and 3D prints, and I fix broken game projects.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hardhittinstudios.com/">
-<meta property="og:title" content="Hard Hittin Studios">
-<meta property="og:description" content="I build games, Discord bots, websites, AI agent tools and 3D prints, and I fix broken game projects.">
-<meta property="og:image" content="https://hardhittinstudios.com/assets/og.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hard Hittin Studios</title><meta name="description" content="Games, Discord bots, websites and AI agent tools by a vibe coder. Built with AI agents, checked by hand.">
+<meta property="og:title" content="Hard Hittin Studios"><meta property="og:image" content="https://hardhittinstudios.com/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#050505;--panel:#0f0f10;--line:#222;--text:#f2f2f2;--dim:#9a9a9a;--red:#e10600;--red2:#ff2a2a;--deep:#5a0000}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
-a{color:inherit}
-h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:1px;line-height:.95}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-
-nav{position:absolute;top:0;left:0;right:0;z-index:5}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
-.logo{font:400 28px "Bebas Neue",sans-serif;letter-spacing:2px;display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo img{width:52px;height:52px}
-.logo b{color:var(--red);font-weight:400}
-nav .links a{font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#ddd;text-decoration:none;margin-left:24px}
-nav .links a:hover{color:var(--red2)}
-
-/* hero: no game footage, a moving red grid */
-.hero{position:relative;min-height:min(90vh,820px);display:flex;align-items:center;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 90%,0 100%);
- background:radial-gradient(ellipse at 75% 40%,rgba(225,6,0,.38),rgba(5,5,5,0) 55%),radial-gradient(ellipse at 10% 90%,rgba(90,0,0,.5),rgba(5,5,5,0) 50%),#050505}
-.hero::before{content:"";position:absolute;inset:-60px;background-image:linear-gradient(rgba(255,40,40,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,40,40,.09) 1px,transparent 1px);
- background-size:60px 60px;transform:perspective(600px) rotateX(55deg) translateY(120px);transform-origin:center 80%;animation:grid 6s linear infinite}
-@keyframes grid{to{background-position:0 60px}}
-.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:140px;width:100%;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
-.hero .mark{width:100%;max-width:400px;justify-self:end;filter:drop-shadow(0 0 40px rgba(225,6,0,.45));animation:pulse 4s ease-in-out infinite}
-@keyframes pulse{50%{filter:drop-shadow(0 0 70px rgba(225,6,0,.7))}}
-.tag{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:6px 12px;margin-bottom:18px}
-.hero h1{font-size:clamp(60px,10vw,140px)}
-.hero h1 span{color:var(--red)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
-.chips span{border:1px solid #3a0a0a;background:rgba(20,0,0,.6);padding:7px 14px;font-weight:600;font-size:14px;letter-spacing:1px}
-.hero p{max-width:560px;color:#cfcfcf;font-size:18px;margin-bottom:30px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:15px 28px;font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.btn.red{background:var(--red);color:#fff}
-.btn.red:hover{background:var(--red2)}
-.btn.out{background:#fff;color:#000}
-
-section{padding:80px 0}
-.head{display:flex;align-items:baseline;gap:18px;margin-bottom:12px}
-.head .num{font:400 30px "Bebas Neue",sans-serif;color:var(--red)}
-.head h2{font-size:clamp(44px,6vw,72px)}
-.lead{color:var(--dim);max-width:660px;margin-bottom:34px}
-
-/* what I build */
-.build{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.bcard{position:relative;background:var(--panel);border:1px solid var(--line);padding:26px 22px 24px;transition:border-color .15s,transform .15s}
-.bcard:hover{border-color:var(--red);transform:translateY(-3px)}
-.bcard svg{width:38px;height:38px;stroke:var(--red2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
-.bcard h3{font-size:32px}
-.bcard p{color:var(--dim);font-size:14px;margin-top:6px}
-.bcard ul{list-style:none;margin-top:12px;display:grid;gap:6px}
-.bcard li{color:#c9c9c9;font-size:13.5px;padding-left:16px;position:relative}
-.bcard li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:2px;background:var(--red)}
-details ul{margin:10px 0 0 18px;color:var(--dim);max-width:760px}
-details li{margin:4px 0}
-details li b{color:#ddd}
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.gal figure{margin:0;background:var(--panel);border:1px solid var(--line)}
-.gal img{display:block;width:100%;height:auto}
-.gal figcaption{padding:14px 16px 16px;color:var(--dim);font-size:14px}
-.gal figcaption b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
-@media (max-width:760px){.gal{grid-template-columns:1fr}}
-.bcard.wide{grid-column:1/-1}
-.bcard.wide ul{grid-template-columns:repeat(2,1fr);column-gap:24px}
-@media (max-width:760px){.bcard.wide ul{grid-template-columns:1fr}}
-.bcard .soon{position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;letter-spacing:2px;color:var(--red2);border:1px solid var(--red);padding:3px 8px}
-
-/* projects */
-.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.pcard{background:linear-gradient(160deg,#160000,#0b0b0b 65%);border-left:3px solid var(--red);padding:24px 24px 22px}
-.pcard .kind{font-size:12px;letter-spacing:3px;font-weight:700;color:var(--red2)}
-.pcard h3{font-size:36px;margin:6px 0 8px}
-.pcard p{color:#c4c4c4;font-size:15px}
-.pcard ul{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
-.pcard li a,.pcard li span{display:inline-block;font-size:13px;padding:5px 10px;border:1px solid #3a0a0a;text-decoration:none}
-.pcard li a:hover{border-color:var(--red)}
-
-.strip{background:var(--red);clip-path:polygon(0 18%,100% 0,100% 82%,0 100%);padding:46px 0}
-.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.strip b{display:block;font:400 40px "Bebas Neue",sans-serif;color:#fff}
-.strip span{color:#ffd9d9;font-size:14px}
-
-/* services: text cards, no game pictures */
-.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:var(--panel);border-top:3px solid var(--red);text-decoration:none;display:flex;justify-content:space-between;gap:16px;align-items:flex-end;padding:24px 22px;transition:background .15s}
-.card:hover{background:#170303}
-.card h3{font-size:34px}
-.card p{color:var(--dim);font-size:14px;margin-top:4px}
-.price{flex:none;text-align:right;font:400 38px "Bebas Neue",sans-serif;color:var(--red2);line-height:1}
-.price small{display:block;font:600 12px Inter,sans-serif;letter-spacing:2px;color:var(--dim)}
-
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st}
-.step{background:var(--panel);padding:22px 18px;border-left:3px solid var(--red)}
-.step::before{counter-increment:st;content:"0" counter(st);font:400 40px "Bebas Neue",sans-serif;color:var(--red);display:block;line-height:1;margin-bottom:8px}
-.step h3{font-size:26px}
-.step p{color:var(--dim);font-size:14px;margin-top:6px}
-
-.about{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:start}
-.about .big{font:400 clamp(34px,4vw,52px) "Bebas Neue",sans-serif;line-height:1}
-.about .big span{color:var(--red)}
-.about p{color:#c9c9c9;margin-bottom:14px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--red);font-weight:700;font-size:20px;line-height:1}
-details[open] summary::after{content:"-"}
-details p{color:var(--dim);margin-top:10px;max-width:760px}
-
-.shop{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(90deg,var(--deep),#0a0a0a);padding:34px 30px;border-left:4px solid var(--red)}
-.shop h3{font-size:40px}
-.shop p{color:#d0b5b5}
-footer{border-top:1px solid var(--line);padding:30px 0 44px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--dim);font-size:13px;letter-spacing:1px}
-footer a{color:#ddd;text-decoration:none;margin-left:18px}
-footer a:hover{color:var(--red2)}
-
-@media (max-width:760px){
- nav .links{display:none}
- .hero .wrap{padding-bottom:100px;grid-template-columns:1fr}
- .hero .mark{order:-1;justify-self:start;max-width:170px}
- .build,.proj,.svc,.strip .wrap,.about{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr 1fr}
- .strip{clip-path:polygon(0 5%,100% 0,100% 95%,0 100%)}
- section{padding:60px 0}
-}
-nav .links a.on{color:var(--red2)}
-.phead{padding:150px 0 10px}
-.phead h1{font-size:72px;line-height:1}
-.phead p{color:var(--dim);margin-top:10px;max-width:640px}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
-.tiles a{display:block;background:var(--panel);border:1px solid var(--line);padding:18px;text-decoration:none;color:#fff;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;letter-spacing:1px}
-.tiles a span{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--dim);letter-spacing:0;margin-top:4px}
-.tiles a:hover{border-color:var(--red)}
-.nextp{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-@media (max-width:760px){nav .links{display:flex!important;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}nav .links a{margin-left:0;font-size:13px;letter-spacing:1px}.tiles{grid-template-columns:1fr 1fr}.phead{padding-top:170px}.phead h1{font-size:52px}}
-
-/* 11-21 site-design pass (homepage): phone nav, one logo on phones, bigger phone headline, readable sizes, focus, reduced motion */
-a:focus-visible,summary:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.hero::before,.hero .mark{animation:none}html{scroll-behavior:auto}}
-@media (max-width:760px){
- nav .wrap{flex-wrap:wrap;gap:10px;padding-top:14px;padding-bottom:10px}
- .logo{font-size:24px}.logo img{width:40px;height:40px}
- nav .links{width:100%;justify-content:space-between!important;gap:0!important;border-top:1px solid #2a0a0a;padding-top:10px}
- nav .links a{font-size:13px;letter-spacing:1px}
- .hero .mark{display:none}
- .hero .wrap{padding-top:130px}
- .hero h1{font-size:clamp(64px,19vw,96px)}
- .hero p{font-size:17px}
-}
-</style>
-</head>
-<body>
-<nav><div class="wrap">
- <a class="logo" href="index.html"><img src="assets/hhs_badge_256.png" alt="Hard Hittin Studios logo" width="52" height="52">HARD HITTIN<b>STUDIOS</b></a>
- <div class="links"><a href="index.html" class="on">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About + FAQ</a><a href="https://hobieyoung.gumroad.com" target="_blank" rel="noopener">Shop</a></div>
-</div></nav>
-
-<header class="hero">
- <div class="wrap">
- <div class="htext">
-  <div class="tag">Hard Hittin Studios - powered by AI agents</div>
-  <h1>I build <span>things.</span><br>And fix them.</h1>
-  <div class="chips"><span>Games</span><span>Discord bots</span><span>Websites</span><span>AI agent tools</span><span>3D prints</span><span>Bug fixes</span></div>
-  <p>I run AI agents every day to build games, bots, tools and sites, and I check every result myself before it goes out.</p>
-  <div class="btns">
-   <a class="btn red" href="https://www.fiverr.com/hobieyoungiv" target="_blank" rel="noopener">Hire me on Fiverr</a>
-   <a class="btn out" href="work.html">See my work</a>
-  </div>
-  </div>
- <img class="mark" src="assets/hhs_badge_512.png" alt="" width="400" height="400">
-</div>
-</header>
-
-<section><div class="wrap"><div class="head"><span class="num">01</span><h2>What I Do</h2></div><p class="lead">Pick one to see the details.</p><div class="tiles"><a href="services.html#build">Games<span>Unreal Engine 5 and Roblox</span></a><a href="services.html#build">Discord Bots<span>Bots and server setups</span></a><a href="services.html#build">Websites<span>Like this one</span></a><a href="services.html#build">AI Agent Tools<span>Agents that do the repeat work</span></a><a href="services.html#build">Bug Fixes<span>Crashes, builds, upgrades</span></a><a href="services.html#build">PC Tune-Ups<span>Lag, stutter, low FPS</span></a><a href="services.html#build">3D Prints<span>Models and custom parts</span></a><a href="services.html#build">Not sure?<span>Ask, the answer is usually yes</span></a></div></div></section>
-
-<div class="strip"><div class="wrap">
- <div><b>AI + me</b><span>Agents do the heavy lifting, I check every result</span></div>
- <div><b>Every day</b><span>Building and shipping something new</span></div>
- <div><b>Clear notes</b><span>You always get what was made or changed</span></div>
-</div></div>
-
-<section style="padding-top:0"><div class="wrap"><div class="nextp"><a class="btn red" href="services.html">Services and prices</a><a class="btn out" href="work.html">See my work</a><a class="btn out" href="about.html">Questions</a></div></div></section>
-
-<section id="shop" style="padding-top:0"><div class="wrap">
- <div class="shop">
-  <div><h3>The Shop</h3><p>Ready-made templates and bot kits.</p></div>
-  <a class="btn red" href="https://hobieyoung.gumroad.com" target="_blank" rel="noopener">Open Gumroad shop</a>
- </div>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/aplus.css"></head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="index.html"><img src="assets/hhs_badge_64.png" alt="Hard Hittin Studios logo" width="28" height="28">Hard Hittin Studios</a>
+<nav class="links" aria-label="Main"><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a class="btn sm" href="https://www.fiverr.com/hobieyoungiv">Hire me</a></nav></div></header>
+<main>
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+ <p class="kick">Vibe coder · games, bots, websites</p>
+ <h1>Built with AI. Checked by hand.</h1>
+ <p class="sub">I make Roblox games, Discord bots, websites and AI agent tools, and test every one in the real thing before it ships.</p>
+ <div class="cta"><a class="btn p" href="https://www.fiverr.com/hobieyoungiv">Start a project</a><a class="tl" href="#work">See the work <span>→</span></a></div>
+ <div class="frame"><img src="assets/work/agent_check.webp" alt="An AI agent checking every frame of a recorded game attack" width="1200" height="750" fetchpriority="high"></div>
 </div></section>
-
-<footer><div class="wrap">
- <span>HARD HITTIN STUDIOS - HOBIE YOUNG</span>
- <span><a href="https://www.fiverr.com/hobieyoungiv" target="_blank" rel="noopener">FIVERR</a><a href="https://hobieyoung.gumroad.com" target="_blank" rel="noopener">GUMROAD</a></span>
-</div></footer>
-</body>
-</html>
+<div class="nums"><div class="wrap">
+ <div class="rise"><b class="r">5</b><span>Roblox games built, tested and live</span></div>
+ <div class="rise"><b>17</b><span>commands in the Discord bot kit, each tested live</span></div>
+ <div class="rise"><b>65</b><span>MMO combat moves approved, each checked frame by frame</span></div>
+</div></div>
+<section id="work"><div class="wrap">
+ <p class="lab">Selected work</p><h2>Real projects, tested in the real thing.</h2>
+ <div class="row rise"><div class="txt"><h3>Five Roblox games, live</h3><p>Dig, fish, climb, scrap and factory games: built, play-tested and published.</p><a class="tl" href="work.html">See the games <span>→</span></a></div>
+  <a class="pic" href="work.html" aria-label="See the Roblox games"><img src="assets/work/roblox_grid.webp" alt="Four of the live Roblox games" width="1200" height="750" loading="lazy"></a></div>
+ <div class="row flip rise"><div class="txt"><h3>Discord Bot Starter Kit</h3><p>17 ready-to-run commands with setup notes, sold on Gumroad.</p><a class="tl" href="work.html">See the kit <span>→</span></a></div>
+  <a class="pic" href="work.html" aria-label="See the Discord bot kit"><img src="assets/work/discord_kit_card.webp" alt="The Discord Bot Starter Kit" width="1200" height="750" loading="lazy"></a></div>
+ <div class="row rise"><div class="txt"><h3>The teleport that went backwards</h3><p>A bug found from the logs, not guessed: one cause, one fix, re-tested frame by frame.</p><a class="tl" href="work.html">Read the fix <span>→</span></a></div>
+  <a class="pic" href="work.html" aria-label="Read the teleport fix"><img src="assets/work/bugfix_card.webp" alt="Before and after frames of the teleport bug fix" width="1200" height="750" loading="lazy"></a></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+ <p class="lab">How it works</p><h2>Three steps. No surprises.</h2>
+ <ol class="steps">
+  <li class="rise"><span class="n">01</span><h3>Tell me the job</h3><p>A message on Fiverr with what you need and when. I reply with a plan and a price.</p></li>
+  <li class="rise"><span class="n">02</span><h3>I build and test</h3><p>Built with AI agents, then checked by hand in the real game, server or browser.</p></li>
+  <li class="rise"><span class="n">03</span><h3>You get proof</h3><p>Video or screenshots of it working, plus the files and notes to run it.</p></li>
+ </ol>
+</div></section>
+<section class="end"><div class="wrap rise">
+ <img src="assets/hhs_badge_256.png" alt="" width="72" height="72" loading="lazy">
+ <h2>Got something to build or fix?</h2><p>Games, bots, websites or a bug nobody can find. Send it over.</p>
+ <div class="cta"><a class="btn p" href="https://www.fiverr.com/hobieyoungiv">Start a project</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><a class="logo" href="index.html"><img src="assets/hhs_badge_64.png" alt="" width="28" height="28" loading="lazy">Hard Hittin Studios</a></div>
+ <div><h3>Work</h3><ul><li><a href="work.html">Projects</a></li><li><a href="services.html">Services</a></li></ul></div>
+ <div><h3>Studio</h3><ul><li><a href="about.html">About</a></li><li><a href="https://www.fiverr.com/hobieyoungiv">Hire me</a></li></ul></div>
+ <div><h3>Shop</h3><ul><li><a href="work.html">Bot kit</a></li></ul></div>
+</div><p class="legal">© 2026 Hard Hittin Studios</p></div></footer>
+<script>
+(function(){var els=document.querySelectorAll('.rise');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body></html>
